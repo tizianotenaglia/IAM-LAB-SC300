@@ -6,7 +6,7 @@ Every module explains what I did, why I made each choice, and includes screensho
 
 ## The scenario
 
-GrapeTech is a fictional small company with its own custom domain (grapetech.online). It has 15 employees across HR, Operations, IT, Finance and Sales, plus an external contractor as a guest user. I'm the Global Administrator, and the goal was to secure and manage the identities of this company the way a real organisation would.
+GrapeTech is a fictional small company with its own custom domain (grapetech.online). It has 15 employees across HR, Operations, IT, Finance and Sales, plus an external contractor as a guest user. I'm the Global Administrator, and the goal was to secure and manage the identities of this company the way i would do it, based on my knowledges.
 
 ## Modules
 
@@ -28,13 +28,5 @@ GrapeTech is a fictional small company with its own custom domain (grapetech.onl
 * Namecheap (domain registration)
 * Tor Browser (risk detection test)
 
-## What I took away from it
-
-\[Two or three sentences in your own words: what you found hardest, what surprised you, or what you'd do differently next time.]
-
-## About me
-
-I'm a winemaker moving into cyber security, with a focus on SOC analysis and identity and access management. This lab is part of my portfolio.
-
-Certifications: CompTIA Security+, Network+, Microsoft SC-300, SC-900, AZ-900, AB-900, Google Cybersecurity Certificate.
-
+  ##Feedback
+  Please if you have any correction or suggestion feel free to contact me, ny opening an issue in this repo.
